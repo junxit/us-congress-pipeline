@@ -1,21 +1,12 @@
 {
-  "checked_since": "2026-11-27T13:39:42Z",
+  "checked_since": "2026-11-28T12:51:16Z",
   "last_outcome": "ok",
-  "last_run": "2026-11-28T13:51:16Z",
-  "last_success": "2026-11-28T13:51:16Z",
-  "measures": {
-    "119": [
-      "hr-11122",
-      "hr-11123",
-      "hr-11124",
-      "hr-11125",
-      "hr-11126",
-      "hr-11127",
-      "hr-11165",
-      "hres-1675"
-    ]
-  },
-  "pending_release_points": [],
+  "last_run": "2026-11-29T13:56:51Z",
+  "last_success": "2026-11-29T13:56:51Z",
+  "measures": {},
+  "pending_release_points": [
+    "pl-119-149"
+  ],
   "release_points": [],
   "unplaceable": []
 }

@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-11-28 13:51 UTC**
+**Last successful update — 2026-11-29 13:56 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,37 +14,45 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-11-28 13:51 UTC |
+| Last run attempted | 2026-11-29 13:56 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-11-27 13:39 UTC |
-| Measures govinfo reported modified | 28 |
-| Branches rewritten | 8 |
-| Rebuilt to the commit already published | 20 |
+| Window asked of govinfo | since 2026-11-28 12:51 UTC |
+| Measures govinfo reported modified | 16 |
+| Branches rewritten | 0 |
+| Rebuilt to the commit already published | 16 |
 
-## Measures updated on the last successful run
+No branch changed. 16 measures were rebuilt from freshly
+fetched upstream records and came out as the commits already
+published, so there was nothing to write. That is the ordinary
+result of a day on which nothing moved, and is not the same as the
+job having failed — the date above would show that.
 
-| Congress | Branches | Measures |
-|---|---|---|
-| 119 | 8 | `hr-11122`, `hr-11123`, `hr-11124`, `hr-11125`, `hr-11126`, `hr-11127`, `hr-11165`, `hres-1675` |
+## US Code release points not built yet
+
+OLRC has published 1 release point(s) that `us-congress-code` does not carry:
+
+- `pl-119-149`
+
+A release point is a full snapshot of ~60,000 files built against the
+one before it — the guard that stops a truncated archive recording
+hundreds of repeals and reversing them two commits later compares the
+two trees — so it is built where that history already is, with
+`uv run uscongress seed-code`, rather than by the daily job. This
+backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-11-27 17:03 UTC**
+**Last successful run — 2026-11-28 15:53 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-11-27 17:03 UTC |
+| Last run attempted | 2026-11-28 15:53 UTC |
 | Outcome | ok |
 | Congress | 119 |
-| Issue days added | 0 |
-| Issue days held | 392 |
-| Refs published | 0 |
-
-No issue day was added on the last successful run. Congress does not
-sit every day, and the Record is published only for the days it does,
-so an unchanged shard is the ordinary result of a recess rather than a
-sign the job failed — the date above would show that.
+| Issue days added | 1 |
+| Issue days held | 393 |
+| Refs published | 2 |
 
 ## What this does not cover
 
