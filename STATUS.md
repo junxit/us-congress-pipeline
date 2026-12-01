@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-11-30 16:32 UTC**
+**Last successful update — 2026-12-01 23:26 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,18 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-11-30 16:32 UTC |
+| Last run attempted | 2026-12-01 23:26 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-11-29 12:56 UTC |
-| Measures govinfo reported modified | 6 |
-| Branches rewritten | 0 |
-| Rebuilt to the commit already published | 6 |
+| Window asked of govinfo | since 2026-11-30 15:32 UTC |
+| Measures govinfo reported modified | 255 |
+| Branches rewritten | 27 |
+| Rebuilt to the commit already published | 211 |
+| Modified but still carrying no text | 17 |
 
-No branch changed. 6 measures were rebuilt from freshly
-fetched upstream records and came out as the commits already
-published, so there was nothing to write. That is the ordinary
-result of a day on which nothing moved, and is not the same as the
-job having failed — the date above would show that.
+## Measures updated on the last successful run
+
+| Congress | Branches | Measures |
+|---|---|---|
+| 119 | 27 | `hr-11092`, `hr-11153`, `hr-11167`, `hr-5254`, `hres-1676`, `hres-1677`, `s-1157`, `s-5773`, `s-5782`, `s-5785`, `s-5786`, `s-5787`, and 15 more |
 
 ## US Code release points not built yet
 
@@ -42,12 +43,12 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-11-29 15:55 UTC**
+**Last successful run — 2026-11-30 19:49 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-11-29 15:55 UTC |
+| Last run attempted | 2026-11-30 19:49 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 0 |
@@ -61,7 +62,7 @@ sign the job failed — the date above would show that.
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-11-30 16:32 UTC**
+**1 thing a schedule cannot do — checked 2026-12-01 23:26 UTC**
 
 | What | What to do |
 |---|---|
