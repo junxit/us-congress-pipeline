@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-01 23:26 UTC**
+**Last successful update — 2026-12-03 04:33 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,19 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-01 23:26 UTC |
+| Last run attempted | 2026-12-03 04:33 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-11-30 15:32 UTC |
-| Measures govinfo reported modified | 255 |
-| Branches rewritten | 27 |
-| Rebuilt to the commit already published | 211 |
-| Modified but still carrying no text | 17 |
+| Window asked of govinfo | since 2026-12-01 22:26 UTC |
+| Measures govinfo reported modified | 267 |
+| Branches rewritten | 38 |
+| Rebuilt to the commit already published | 205 |
+| Modified but still carrying no text | 24 |
 
 ## Measures updated on the last successful run
 
 | Congress | Branches | Measures |
 |---|---|---|
-| 119 | 27 | `hr-11092`, `hr-11153`, `hr-11167`, `hr-5254`, `hres-1676`, `hres-1677`, `s-1157`, `s-5773`, `s-5782`, `s-5785`, `s-5786`, `s-5787`, and 15 more |
+| 119 | 38 | `hr-11090`, `hr-11121`, `hr-11145`, `hr-11146`, `hr-11150`, `hr-11168`, `hr-11170`, `hr-1669`, `hr-185`, `hr-2332`, `hr-2478`, `hr-3100`, and 26 more |
 
 ## US Code release points not built yet
 
@@ -43,26 +43,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-11-30 19:49 UTC**
+**Last successful run — 2026-12-02 03:46 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-11-30 19:49 UTC |
+| Last run attempted | 2026-12-02 03:46 UTC |
 | Outcome | ok |
 | Congress | 119 |
-| Issue days added | 0 |
-| Issue days held | 393 |
-| Refs published | 0 |
-
-No issue day was added on the last successful run. Congress does not
-sit every day, and the Record is published only for the days it does,
-so an unchanged shard is the ordinary result of a recess rather than a
-sign the job failed — the date above would show that.
+| Issue days added | 1 |
+| Issue days held | 394 |
+| Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-01 23:26 UTC**
+**1 thing a schedule cannot do — checked 2026-12-03 04:33 UTC**
 
 | What | What to do |
 |---|---|
