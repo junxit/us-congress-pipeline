@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-03 04:33 UTC**
+**Last successful update — 2026-12-04 05:42 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,19 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-03 04:33 UTC |
+| Last run attempted | 2026-12-04 05:42 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-01 22:26 UTC |
-| Measures govinfo reported modified | 267 |
-| Branches rewritten | 38 |
-| Rebuilt to the commit already published | 205 |
-| Modified but still carrying no text | 24 |
+| Window asked of govinfo | since 2026-12-03 03:33 UTC |
+| Measures govinfo reported modified | 252 |
+| Branches rewritten | 51 |
+| Rebuilt to the commit already published | 171 |
+| Modified but still carrying no text | 30 |
 
 ## Measures updated on the last successful run
 
 | Congress | Branches | Measures |
 |---|---|---|
-| 119 | 38 | `hr-11090`, `hr-11121`, `hr-11145`, `hr-11146`, `hr-11150`, `hr-11168`, `hr-11170`, `hr-1669`, `hr-185`, `hr-2332`, `hr-2478`, `hr-3100`, and 26 more |
+| 119 | 51 | `hr-11090`, `hr-11171`, `hr-11172`, `hr-11173`, `hr-11174`, `hr-11175`, `hr-11176`, `hr-11177`, `hr-11179`, `hr-11180`, `hr-11183`, `hr-11185`, and 39 more |
 
 ## US Code release points not built yet
 
@@ -43,21 +43,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-02 03:46 UTC**
+**Last successful run — 2026-12-03 08:26 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-02 03:46 UTC |
+| Last run attempted | 2026-12-03 08:26 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 1 |
-| Issue days held | 394 |
+| Issue days held | 395 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-03 04:33 UTC**
+**1 thing a schedule cannot do — checked 2026-12-04 05:42 UTC**
 
 | What | What to do |
 |---|---|
