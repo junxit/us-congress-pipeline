@@ -14,13 +14,15 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-04 05:42 UTC |
-| Outcome | ok |
-| Window asked of govinfo | since 2026-12-03 03:33 UTC |
-| Measures govinfo reported modified | 252 |
-| Branches rewritten | 51 |
-| Rebuilt to the commit already published | 171 |
-| Modified but still carrying no text | 30 |
+| Last run attempted | 2026-12-05 13:59 UTC |
+| Outcome | BILLSTATUS-119hr6644: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00052.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; BILLSTATUS-119hr2347: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00267.xml'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 |
+| Window asked of govinfo | since 2026-12-04 04:42 UTC |
+| Measures govinfo reported modified | 295 |
+| Branches rewritten | 128 |
+| Rebuilt to the commit already published | 128 |
+| Modified but still carrying no text | 37 |
 
 ## Measures updated on the last successful run
 
@@ -43,21 +45,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-03 08:26 UTC**
+**Last successful run — 2026-12-04 15:30 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-03 08:26 UTC |
+| Last run attempted | 2026-12-04 15:30 UTC |
 | Outcome | ok |
 | Congress | 119 |
-| Issue days added | 1 |
-| Issue days held | 395 |
+| Issue days added | 2 |
+| Issue days held | 397 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-04 05:42 UTC**
+**1 thing a schedule cannot do — checked 2026-12-05 13:59 UTC**
 
 | What | What to do |
 |---|---|
