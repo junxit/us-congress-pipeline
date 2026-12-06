@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-04 05:42 UTC**
+**Last successful update — 2026-12-06 14:10 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,21 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-05 13:59 UTC |
-| Outcome | BILLSTATUS-119hr6644: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00052.xml'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403; BILLSTATUS-119hr2347: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00267.xml'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403 |
+| Last run attempted | 2026-12-06 14:10 UTC |
+| Outcome | ok |
 | Window asked of govinfo | since 2026-12-04 04:42 UTC |
-| Measures govinfo reported modified | 295 |
-| Branches rewritten | 128 |
-| Rebuilt to the commit already published | 128 |
+| Measures govinfo reported modified | 305 |
+| Branches rewritten | 3 |
+| Rebuilt to the commit already published | 265 |
 | Modified but still carrying no text | 37 |
 
 ## Measures updated on the last successful run
 
 | Congress | Branches | Measures |
 |---|---|---|
-| 119 | 51 | `hr-11090`, `hr-11171`, `hr-11172`, `hr-11173`, `hr-11174`, `hr-11175`, `hr-11176`, `hr-11177`, `hr-11179`, `hr-11180`, `hr-11183`, `hr-11185`, and 39 more |
+| 119 | 3 | `hr-1493`, `hr-2347`, `hr-8957` |
 
 ## US Code release points not built yet
 
@@ -45,21 +43,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-04 15:30 UTC**
+**Last successful run — 2026-12-05 15:59 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-04 15:30 UTC |
+| Last run attempted | 2026-12-05 15:59 UTC |
 | Outcome | ok |
 | Congress | 119 |
-| Issue days added | 2 |
-| Issue days held | 397 |
+| Issue days added | 1 |
+| Issue days held | 398 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-05 13:59 UTC**
+**1 thing a schedule cannot do — checked 2026-12-06 14:10 UTC**
 
 | What | What to do |
 |---|---|
