@@ -1,15 +1,9 @@
 {
-  "checked_since": "2026-12-04T04:42:53Z",
+  "checked_since": "2026-12-06T13:10:26Z",
   "last_outcome": "ok",
-  "last_run": "2026-12-06T14:10:26Z",
-  "last_success": "2026-12-06T14:10:26Z",
-  "measures": {
-    "119": [
-      "hr-1493",
-      "hr-2347",
-      "hr-8957"
-    ]
-  },
+  "last_run": "2026-12-07T16:38:26Z",
+  "last_success": "2026-12-07T16:38:26Z",
+  "measures": {},
   "pending_release_points": [
     "pl-119-149"
   ],

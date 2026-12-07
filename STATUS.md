@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-06 14:10 UTC**
+**Last successful update — 2026-12-07 16:38 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,19 +14,18 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-06 14:10 UTC |
+| Last run attempted | 2026-12-07 16:38 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-04 04:42 UTC |
-| Measures govinfo reported modified | 305 |
-| Branches rewritten | 3 |
-| Rebuilt to the commit already published | 265 |
-| Modified but still carrying no text | 37 |
+| Window asked of govinfo | since 2026-12-06 13:10 UTC |
+| Measures govinfo reported modified | 24 |
+| Branches rewritten | 0 |
+| Rebuilt to the commit already published | 24 |
 
-## Measures updated on the last successful run
-
-| Congress | Branches | Measures |
-|---|---|---|
-| 119 | 3 | `hr-1493`, `hr-2347`, `hr-8957` |
+No branch changed. 24 measures were rebuilt from freshly
+fetched upstream records and came out as the commits already
+published, so there was nothing to write. That is the ordinary
+result of a day on which nothing moved, and is not the same as the
+job having failed — the date above would show that.
 
 ## US Code release points not built yet
 
@@ -43,21 +42,26 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-05 15:59 UTC**
+**Last successful run — 2026-12-06 16:01 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-05 15:59 UTC |
+| Last run attempted | 2026-12-06 16:01 UTC |
 | Outcome | ok |
 | Congress | 119 |
-| Issue days added | 1 |
+| Issue days added | 0 |
 | Issue days held | 398 |
-| Refs published | 2 |
+| Refs published | 0 |
+
+No issue day was added on the last successful run. Congress does not
+sit every day, and the Record is published only for the days it does,
+so an unchanged shard is the ordinary result of a recess rather than a
+sign the job failed — the date above would show that.
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-06 14:10 UTC**
+**1 thing a schedule cannot do — checked 2026-12-07 16:38 UTC**
 
 | What | What to do |
 |---|---|
