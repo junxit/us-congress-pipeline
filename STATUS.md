@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-07 16:38 UTC**
+**Last successful update — 2026-12-08 16:11 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,24 +14,26 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-07 16:38 UTC |
+| Last run attempted | 2026-12-08 16:11 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-06 13:10 UTC |
-| Measures govinfo reported modified | 24 |
-| Branches rewritten | 0 |
-| Rebuilt to the commit already published | 24 |
+| Window asked of govinfo | since 2026-12-07 15:38 UTC |
+| Measures govinfo reported modified | 125 |
+| Branches rewritten | 4 |
+| Rebuilt to the commit already published | 119 |
+| Modified but still carrying no text | 2 |
 
-No branch changed. 24 measures were rebuilt from freshly
-fetched upstream records and came out as the commits already
-published, so there was nothing to write. That is the ordinary
-result of a day on which nothing moved, and is not the same as the
-job having failed — the date above would show that.
+## Measures updated on the last successful run
+
+| Congress | Branches | Measures |
+|---|---|---|
+| 119 | 4 | `hconres-87`, `hconres-88`, `hconres-89`, `hr-666` |
 
 ## US Code release points not built yet
 
-OLRC has published 1 release point(s) that `us-congress-code` does not carry:
+OLRC has published 2 release point(s) that `us-congress-code` does not carry:
 
 - `pl-119-149`
+- `pl-119-154`
 
 A release point is a full snapshot of ~60,000 files built against the
 one before it — the guard that stops a truncated archive recording
@@ -42,12 +44,12 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-06 16:01 UTC**
+**Last successful run — 2026-12-07 20:21 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-06 16:01 UTC |
+| Last run attempted | 2026-12-07 20:21 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 0 |
@@ -61,7 +63,7 @@ sign the job failed — the date above would show that.
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-07 16:38 UTC**
+**1 thing a schedule cannot do — checked 2026-12-08 16:11 UTC**
 
 | What | What to do |
 |---|---|

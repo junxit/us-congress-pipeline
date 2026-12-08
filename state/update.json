@@ -1,11 +1,19 @@
 {
-  "checked_since": "2026-12-06T13:10:26Z",
+  "checked_since": "2026-12-07T15:38:26Z",
   "last_outcome": "ok",
-  "last_run": "2026-12-07T16:38:26Z",
-  "last_success": "2026-12-07T16:38:26Z",
-  "measures": {},
+  "last_run": "2026-12-08T16:11:51Z",
+  "last_success": "2026-12-08T16:11:51Z",
+  "measures": {
+    "119": [
+      "hconres-87",
+      "hconres-88",
+      "hconres-89",
+      "hr-666"
+    ]
+  },
   "pending_release_points": [
-    "pl-119-149"
+    "pl-119-149",
+    "pl-119-154"
   ],
   "release_points": [],
   "unplaceable": []
