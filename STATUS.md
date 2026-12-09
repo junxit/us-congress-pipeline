@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-08 16:11 UTC**
+**Last successful update — 2026-12-09 18:40 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,19 +14,16 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-08 16:11 UTC |
+| Last run attempted | 2026-12-09 18:40 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-07 15:38 UTC |
-| Measures govinfo reported modified | 125 |
-| Branches rewritten | 4 |
-| Rebuilt to the commit already published | 119 |
-| Modified but still carrying no text | 2 |
+| Window asked of govinfo | since 2026-12-08 15:11 UTC |
+| Measures govinfo reported modified | 0 |
+| Branches rewritten | 0 |
+| Rebuilt to the commit already published | 0 |
 
-## Measures updated on the last successful run
-
-| Congress | Branches | Measures |
-|---|---|---|
-| 119 | 4 | `hconres-87`, `hconres-88`, `hconres-89`, `hr-666` |
+No measure changed on the last successful run. That is an ordinary
+result — Congress does not sit every day — and is not the same as the
+job having failed, which the date above would show.
 
 ## US Code release points not built yet
 
@@ -44,30 +41,25 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-07 20:21 UTC**
+**Last successful run — 2026-12-08 19:11 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-07 20:21 UTC |
+| Last run attempted | 2026-12-08 19:11 UTC |
 | Outcome | ok |
 | Congress | 119 |
-| Issue days added | 0 |
-| Issue days held | 398 |
-| Refs published | 0 |
-
-No issue day was added on the last successful run. Congress does not
-sit every day, and the Record is published only for the days it does,
-so an unchanged shard is the ordinary result of a recess rather than a
-sign the job failed — the date above would show that.
+| Issue days added | 1 |
+| Issue days held | 399 |
+| Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-08 16:11 UTC**
+**1 thing a schedule cannot do — checked 2026-12-09 18:40 UTC**
 
 | What | What to do |
 |---|---|
-| 1 US Code release point(s) published upstream and not built: `pl-119-149` | Run `uscongress seed-code` where `us-congress-code` already is; a release point is built against its predecessor |
+| 2 US Code release point(s) published upstream and not built: `pl-119-149`, `pl-119-154` | Run `uscongress seed-code` where `us-congress-code` already is; a release point is built against its predecessor |
 
 This list is computed, not remembered. It is empty on an ordinary day,
 and this section is absent when it is empty.
