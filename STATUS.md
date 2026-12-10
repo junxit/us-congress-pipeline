@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-09 18:40 UTC**
+**Last successful update — 2026-12-10 20:32 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,16 +14,18 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-09 18:40 UTC |
+| Last run attempted | 2026-12-10 20:32 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-08 15:11 UTC |
-| Measures govinfo reported modified | 0 |
-| Branches rewritten | 0 |
-| Rebuilt to the commit already published | 0 |
+| Window asked of govinfo | since 2026-12-09 17:40 UTC |
+| Measures govinfo reported modified | 490 |
+| Branches rewritten | 63 |
+| Rebuilt to the commit already published | 427 |
 
-No measure changed on the last successful run. That is an ordinary
-result — Congress does not sit every day — and is not the same as the
-job having failed, which the date above would show.
+## Measures updated on the last successful run
+
+| Congress | Branches | Measures |
+|---|---|---|
+| 119 | 63 | `hjres-210`, `hr-11087`, `hr-11100`, `hr-11191`, `hr-11206`, `hr-11207`, `hr-11208`, `hr-11209`, `hr-11210`, `hr-11211`, `hr-11214`, `hr-11215`, and 51 more |
 
 ## US Code release points not built yet
 
@@ -41,21 +43,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-08 19:11 UTC**
+**Last successful run — 2026-12-09 21:53 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-08 19:11 UTC |
+| Last run attempted | 2026-12-09 21:53 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 1 |
-| Issue days held | 399 |
+| Issue days held | 400 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-09 18:40 UTC**
+**1 thing a schedule cannot do — checked 2026-12-10 20:32 UTC**
 
 | What | What to do |
 |---|---|
