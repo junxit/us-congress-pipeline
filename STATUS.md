@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-10 20:32 UTC**
+**Last successful update — 2026-12-11 21:41 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,18 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-10 20:32 UTC |
+| Last run attempted | 2026-12-11 21:41 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-09 17:40 UTC |
-| Measures govinfo reported modified | 490 |
-| Branches rewritten | 63 |
-| Rebuilt to the commit already published | 427 |
+| Window asked of govinfo | since 2026-12-10 19:32 UTC |
+| Measures govinfo reported modified | 810 |
+| Branches rewritten | 232 |
+| Rebuilt to the commit already published | 432 |
+| Modified but still carrying no text | 146 |
 
 ## Measures updated on the last successful run
 
 | Congress | Branches | Measures |
 |---|---|---|
-| 119 | 63 | `hjres-210`, `hr-11087`, `hr-11100`, `hr-11191`, `hr-11206`, `hr-11207`, `hr-11208`, `hr-11209`, `hr-11210`, `hr-11211`, `hr-11214`, `hr-11215`, and 51 more |
+| 119 | 232 | `hconres-127`, `hjres-213`, `hr-1008`, `hr-1009`, `hr-10305`, `hr-1031`, `hr-10443`, `hr-11073`, `hr-11101`, `hr-11220`, `hr-11242`, `hr-11243`, and 220 more |
 
 ## US Code release points not built yet
 
@@ -43,21 +44,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-09 21:53 UTC**
+**Last successful run — 2026-12-10 23:39 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-09 21:53 UTC |
+| Last run attempted | 2026-12-10 23:39 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 1 |
-| Issue days held | 400 |
+| Issue days held | 401 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-10 20:32 UTC**
+**1 thing a schedule cannot do — checked 2026-12-11 21:40 UTC**
 
 | What | What to do |
 |---|---|
