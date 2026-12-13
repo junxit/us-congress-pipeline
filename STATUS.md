@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-12 20:22 UTC**
+**Last successful update — 2026-12-13 19:42 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,19 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-12 20:22 UTC |
+| Last run attempted | 2026-12-13 19:42 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-11 20:41 UTC |
-| Measures govinfo reported modified | 268 |
-| Branches rewritten | 73 |
-| Rebuilt to the commit already published | 151 |
-| Modified but still carrying no text | 44 |
+| Window asked of govinfo | since 2026-12-12 19:22 UTC |
+| Measures govinfo reported modified | 37 |
+| Branches rewritten | 0 |
+| Rebuilt to the commit already published | 21 |
+| Modified but still carrying no text | 16 |
 
-## Measures updated on the last successful run
-
-| Congress | Branches | Measures |
-|---|---|---|
-| 119 | 73 | `hconres-126`, `hconres-128`, `hconres-129`, `hjres-229`, `hjres-230`, `hjres-231`, `hr-10443`, `hr-11169`, `hr-11235`, `hr-11250`, `hr-11267`, `hr-11268`, and 61 more |
+No branch changed. 21 measures were rebuilt from freshly
+fetched upstream records and came out as the commits already
+published, so there was nothing to write. That is the ordinary
+result of a day on which nothing moved, and is not the same as the
+job having failed — the date above would show that.
 
 ## US Code release points not built yet
 
@@ -44,21 +44,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-11 23:59 UTC**
+**Last successful run — 2026-12-12 22:50 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-11 23:59 UTC |
+| Last run attempted | 2026-12-12 22:50 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 1 |
-| Issue days held | 402 |
+| Issue days held | 403 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-12 20:22 UTC**
+**1 thing a schedule cannot do — checked 2026-12-13 19:42 UTC**
 
 | What | What to do |
 |---|---|
