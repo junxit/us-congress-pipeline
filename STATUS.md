@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-14 21:56 UTC**
+**Last successful update — 2026-12-16 00:54 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,16 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-14 21:56 UTC |
+| Last run attempted | 2026-12-16 00:54 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-13 18:42 UTC |
-| Measures govinfo reported modified | 0 |
-| Branches rewritten | 0 |
-| Rebuilt to the commit already published | 0 |
+| Window asked of govinfo | since 2026-12-14 20:56 UTC |
+| Measures govinfo reported modified | 491 |
+| Branches rewritten | 61 |
+| Rebuilt to the commit already published | 375 |
+| Modified but still carrying no text | 55 |
 
-No measure changed on the last successful run. That is an ordinary
-result — Congress does not sit every day — and is not the same as the
-job having failed, which the date above would show.
+## Measures updated on the last successful run
+
+| Congress | Branches | Measures |
+|---|---|---|
+| 119 | 61 | `hr-11270`, `hr-11315`, `hr-11322`, `hr-11323`, `hr-11324`, `hr-11325`, `hr-11326`, `hr-11327`, `hr-11329`, `hr-11330`, `hr-11332`, `hr-11335`, and 49 more |
 
 ## US Code release points not built yet
 
@@ -41,12 +44,12 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-13 22:25 UTC**
+**Last successful run — 2026-12-15 02:58 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-13 22:25 UTC |
+| Last run attempted | 2026-12-15 02:58 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 0 |
@@ -60,7 +63,7 @@ sign the job failed — the date above would show that.
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-14 21:56 UTC**
+**1 thing a schedule cannot do — checked 2026-12-16 00:54 UTC**
 
 | What | What to do |
 |---|---|
