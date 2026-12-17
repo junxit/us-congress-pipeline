@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-16 15:46 UTC**
+**Last successful update — 2026-12-17 11:26 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,16 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-16 15:46 UTC |
+| Last run attempted | 2026-12-17 11:26 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-15 23:54 UTC |
-| Measures govinfo reported modified | 0 |
-| Branches rewritten | 0 |
-| Rebuilt to the commit already published | 0 |
+| Window asked of govinfo | since 2026-12-16 14:46 UTC |
+| Measures govinfo reported modified | 532 |
+| Branches rewritten | 94 |
+| Rebuilt to the commit already published | 365 |
+| Modified but still carrying no text | 73 |
 
-No measure changed on the last successful run. That is an ordinary
-result — Congress does not sit every day — and is not the same as the
-job having failed, which the date above would show.
+## Measures updated on the last successful run
+
+| Congress | Branches | Measures |
+|---|---|---|
+| 119 | 94 | `hconres-128`, `hr-11292`, `hr-11305`, `hr-11306`, `hr-11307`, `hr-11308`, `hr-11309`, `hr-11311`, `hr-11312`, `hr-11314`, `hr-11318`, `hr-11319`, and 82 more |
 
 ## US Code release points not built yet
 
@@ -41,21 +44,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-16 02:42 UTC**
+**Last successful run — 2026-12-16 17:40 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-16 02:42 UTC |
+| Last run attempted | 2026-12-16 17:40 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 1 |
-| Issue days held | 404 |
+| Issue days held | 405 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-16 15:46 UTC**
+**1 thing a schedule cannot do — checked 2026-12-17 11:26 UTC**
 
 | What | What to do |
 |---|---|
