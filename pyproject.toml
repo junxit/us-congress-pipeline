@@ -7,7 +7,7 @@ requires-python = ">=3.13"
 # someone means it to. Dependabot proposes the upgrades, and
 # tests/test_toolchain.py fails on a range.
 dependencies = [
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     # Hardened XML parsing. The stdlib parser is vulnerable to entity-expansion
     # and external-entity attacks, and this pipeline parses tens of gigabytes of
     # third-party XML.
