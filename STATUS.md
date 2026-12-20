@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-19 10:27 UTC**
+**Last successful update — 2026-12-20 10:33 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,19 +14,19 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-19 10:27 UTC |
+| Last run attempted | 2026-12-20 10:33 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-18 09:55 UTC |
-| Measures govinfo reported modified | 534 |
-| Branches rewritten | 29 |
-| Rebuilt to the commit already published | 369 |
-| Modified but still carrying no text | 136 |
+| Window asked of govinfo | since 2026-12-19 09:27 UTC |
+| Measures govinfo reported modified | 544 |
+| Branches rewritten | 175 |
+| Rebuilt to the commit already published | 365 |
+| Modified but still carrying no text | 4 |
 
 ## Measures updated on the last successful run
 
 | Congress | Branches | Measures |
 |---|---|---|
-| 119 | 29 | `hr-11540`, `hr-11551`, `hr-11555`, `hr-11556`, `hr-11560`, `hr-11564`, `hr-1520`, `hr-185`, `hr-3937`, `hr-6644`, `hr-7618`, `hr-8463`, and 17 more |
+| 119 | 175 | `hjres-210`, `hjres-213`, `hjres-223`, `hr-1008`, `hr-1009`, `hr-11095`, `hr-11225`, `hr-11270`, `hr-11336`, `hr-11339`, `hr-11341`, `hr-11343`, and 163 more |
 
 ## US Code release points not built yet
 
@@ -45,25 +45,25 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-18 13:29 UTC**
+**Last successful run — 2026-12-19 12:51 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-18 13:29 UTC |
+| Last run attempted | 2026-12-19 12:51 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 1 |
-| Issue days held | 406 |
+| Issue days held | 407 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-19 10:27 UTC**
+**1 thing a schedule cannot do — checked 2026-12-20 10:33 UTC**
 
 | What | What to do |
 |---|---|
-| 2 US Code release point(s) published upstream and not built: `pl-119-149`, `pl-119-154` | Run `uscongress seed-code` where `us-congress-code` already is; a release point is built against its predecessor |
+| 3 US Code release point(s) published upstream and not built: `pl-119-149`, `pl-119-154`, `pl-119-162not155` | Run `uscongress seed-code` where `us-congress-code` already is; a release point is built against its predecessor |
 
 This list is computed, not remembered. It is empty on an ordinary day,
 and this section is absent when it is empty.
