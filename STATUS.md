@@ -1,6 +1,6 @@
 # Status
 
-**Last successful update — 2026-12-21 12:33 UTC**
+**Last successful update — 2026-12-22 12:23 UTC**
 
 This file is written by `uv run uscongress update`, which runs daily. It is
 here because the way a project like this dies is not with an error: a
@@ -14,19 +14,18 @@ If that date is more than 2 days old, the loop has stopped.
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-21 12:33 UTC |
+| Last run attempted | 2026-12-22 12:23 UTC |
 | Outcome | ok |
-| Window asked of govinfo | since 2026-12-20 09:33 UTC |
-| Measures govinfo reported modified | 404 |
-| Branches rewritten | 33 |
-| Rebuilt to the commit already published | 329 |
-| Modified but still carrying no text | 42 |
+| Window asked of govinfo | since 2026-12-21 11:33 UTC |
+| Measures govinfo reported modified | 517 |
+| Branches rewritten | 72 |
+| Rebuilt to the commit already published | 445 |
 
 ## Measures updated on the last successful run
 
 | Congress | Branches | Measures |
 |---|---|---|
-| 119 | 33 | `hr-11515`, `hr-11519`, `hr-11521`, `hr-1829`, `hr-2252`, `hr-2805`, `hr-3307`, `hr-3334`, `hr-3937`, `hr-6207`, `hr-7031`, `hr-7254`, and 21 more |
+| 119 | 72 | `hjres-223`, `hjres-224`, `hjres-225`, `hjres-226`, `hjres-227`, `hjres-228`, `hr-10136`, `hr-11249`, `hr-11270`, `hr-11424`, `hr-11439`, `hr-1144`, and 60 more |
 
 ## US Code release points not built yet
 
@@ -45,21 +44,21 @@ backlog is stated rather than left to be noticed.
 
 ## Congressional Record
 
-**Last successful run — 2026-12-20 12:57 UTC**
+**Last successful run — 2026-12-21 16:26 UTC**
 
 | | |
 |---|---|
 | **Heartbeat** | current |
-| Last run attempted | 2026-12-20 12:57 UTC |
+| Last run attempted | 2026-12-21 16:26 UTC |
 | Outcome | ok |
 | Congress | 119 |
 | Issue days added | 1 |
-| Issue days held | 408 |
+| Issue days held | 409 |
 | Refs published | 2 |
 
 ## Needs a person
 
-**1 thing a schedule cannot do — checked 2026-12-21 12:33 UTC**
+**1 thing a schedule cannot do — checked 2026-12-22 12:23 UTC**
 
 | What | What to do |
 |---|---|
