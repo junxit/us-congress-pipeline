@@ -1,9 +1,9 @@
 {
   "congress": 119,
-  "days_built": 1,
+  "days_built": 0,
   "days_present": 411,
   "last_outcome": "ok",
-  "last_run": "2026-12-25T14:24:17Z",
-  "last_success": "2026-12-25T14:24:17Z",
-  "refs_published": 2
+  "last_run": "2026-12-26T13:53:15Z",
+  "last_success": "2026-12-26T13:53:15Z",
+  "refs_published": 0
 }
